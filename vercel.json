@@ -71,6 +71,10 @@
       "destination": "https://api-production-90b0.up.railway.app/contact"
     },
     {
+      "source": "/creators",
+      "destination": "https://api-production-90b0.up.railway.app/creators"
+    },
+    {
       "source": "/m",
       "destination": "https://api-production-90b0.up.railway.app/m"
     },
