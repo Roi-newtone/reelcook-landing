@@ -68,7 +68,7 @@
     },
     {
       "source": "/contact",
-      "destination": "https://api-production-90b0.up.railway.app/api/contact"
+      "destination": "https://api-production-90b0.up.railway.app/contact"
     },
     {
       "source": "/m",
