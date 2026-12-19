@@ -67,6 +67,10 @@
       "destination": "https://api-production-90b0.up.railway.app/.well-known/assetlinks.json"
     },
     {
+      "source": "/contact",
+      "destination": "https://api-production-90b0.up.railway.app/api/contact"
+    },
+    {
       "source": "/m",
       "destination": "https://api-production-90b0.up.railway.app/m"
     },
