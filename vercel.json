@@ -75,6 +75,10 @@
       "destination": "https://api-production-90b0.up.railway.app/creators"
     },
     {
+      "source": "/import/:token",
+      "destination": "https://api-production-90b0.up.railway.app/import/:token"
+    },
+    {
       "source": "/m",
       "destination": "https://api-production-90b0.up.railway.app/m"
     },
